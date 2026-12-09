@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "updatedOn": "2026-12-09",
+  "rates": [
+    {
+      "year": 2026,
+      "occupation": "일반직 지방공무원",
+      "grade": 5,
+      "effectiveFrom": "2026-01-01",
+      "effectiveThrough": "2026-12-31",
+      "overtimeHourly": 16053,
+      "nightHourly": 5351,
+      "holidayDaily": 129043,
+      "source": "행정안전부 지방공무원보수업무 등 처리지침 별표 2 (요청자가 제공한 표)",
+      "sourceUrl": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161179099",
+      "origin": "OFFICIAL"
+    },
+    {
+      "year": 2026,
+      "occupation": "일반직 지방공무원",
+      "grade": 6,
+      "effectiveFrom": "2026-01-01",
+      "effectiveThrough": "2026-12-31",
+      "overtimeHourly": 13692,
+      "nightHourly": 4564,
+      "holidayDaily": 110065,
+      "source": "행정안전부 지방공무원보수업무 등 처리지침 별표 2 (요청자가 제공한 표)",
+      "sourceUrl": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161179099",
+      "origin": "OFFICIAL"
+    },
+    {
+      "year": 2026,
+      "occupation": "일반직 지방공무원",
+      "grade": 7,
+      "effectiveFrom": "2026-01-01",
+      "effectiveThrough": "2026-12-31",
+      "overtimeHourly": 12368,
+      "nightHourly": 4123,
+      "holidayDaily": 99422,
+      "source": "행정안전부 지방공무원보수업무 등 처리지침 별표 2 (요청자가 제공한 표)",
+      "sourceUrl": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161179099",
+      "origin": "OFFICIAL"
+    },
+    {
+      "year": 2026,
+      "occupation": "일반직 지방공무원",
+      "grade": 8,
+      "effectiveFrom": "2026-01-01",
+      "effectiveThrough": "2026-12-31",
+      "overtimeHourly": 12113,
+      "nightHourly": 4038,
+      "holidayDaily": 97373,
+      "source": "행정안전부 지방공무원보수업무 등 처리지침 별표 2 (요청자가 제공한 표)",
+      "sourceUrl": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161179099",
+      "origin": "OFFICIAL"
+    },
+    {
+      "year": 2026,
+      "occupation": "일반직 지방공무원",
+      "grade": 9,
+      "effectiveFrom": "2026-01-01",
+      "effectiveThrough": "2026-12-31",
+      "overtimeHourly": 10949,
+      "nightHourly": 3650,
+      "holidayDaily": 88017,
+      "source": "행정안전부 지방공무원보수업무 등 처리지침 별표 2 (요청자가 제공한 표)",
+      "sourceUrl": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161179099",
+      "origin": "OFFICIAL"
+    }
+  ]
+}
