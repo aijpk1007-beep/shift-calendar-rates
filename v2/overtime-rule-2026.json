@@ -1,0 +1,14 @@
+{
+ "kind": "overtimeRule",
+ "effectiveFrom": "2026-01-01",
+ "status": "official",
+ "source": "지방공무원 수당 등에 관한 규정 제15조·제17조, 지식 베이스 1.2",
+ "referenceStep": 10,
+ "ratioPercentByGrade": {
+  "5": 55,
+  "6": 55,
+  "7": 55,
+  "8": 60,
+  "9": 60
+ }
+}

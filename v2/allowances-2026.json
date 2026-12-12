@@ -1,0 +1,335 @@
+{
+  "kind": "allowances",
+  "effectiveFrom": "2026-01-01",
+  "status": "official",
+  "source": "지방공무원 수당 등에 관한 규정 (정근수당 별표 2, 가족수당 제10조), 2026년 정액급식비·직급보조비 (지식 베이스 2장)",
+  "mealAllowance": 160000,
+  "gradeAllowance": {
+    "8": 175000,
+    "9": 175000
+  },
+  "family": {
+    "spouse": 40000,
+    "child1": 50000,
+    "child2": 80000,
+    "child3plus": 120000,
+    "otherDependent": 20000,
+    "maxDependentsExceptChildren": 4
+  },
+  "seniorityRates": [
+    {
+      "minMonths": 0,
+      "value": 10
+    },
+    {
+      "minMonths": 24,
+      "value": 20
+    },
+    {
+      "minMonths": 60,
+      "value": 25
+    },
+    {
+      "minMonths": 72,
+      "value": 30
+    },
+    {
+      "minMonths": 84,
+      "value": 35
+    },
+    {
+      "minMonths": 96,
+      "value": 40
+    },
+    {
+      "minMonths": 108,
+      "value": 45
+    },
+    {
+      "minMonths": 120,
+      "value": 50
+    }
+  ],
+  "seniorityAddon": [
+    {
+      "minMonths": 0,
+      "value": 30000
+    },
+    {
+      "minMonths": 60,
+      "value": 50000
+    },
+    {
+      "minMonths": 120,
+      "value": 60000
+    },
+    {
+      "minMonths": 180,
+      "value": 80000
+    },
+    {
+      "minMonths": 240,
+      "value": 110000
+    },
+    {
+      "minMonths": 300,
+      "value": 130000
+    }
+  ],
+  "inCityTrip": {
+    "over1h": 10000,
+    "over4h": 20000,
+    "dailyMax": 20000,
+    "source": "공무원 여비 규정 근무지내 국내출장 (4시간 이상 2만 원, 4시간 미만 1만 원, 하루 2만 원 한도)"
+  },
+  "techInfo": {
+    "eligibleGroups": [
+      "과학기술직군",
+      "관리운영직군"
+    ],
+    "eligibleSeries": [
+      "전산"
+    ],
+    "byGrade": [
+      {
+        "maxGrade": 5,
+        "amount": 50000
+      },
+      {
+        "maxGrade": 7,
+        "amount": 30000
+      },
+      {
+        "maxGrade": 9,
+        "amount": 20000
+      }
+    ],
+    "licenseAddon": {
+      "기술사": 50000,
+      "기능장": 30000,
+      "기사": 30000,
+      "산업기사": 20000
+    },
+    "driverAddon": [
+      {
+        "maxGrade": 7,
+        "amount": 10000
+      },
+      {
+        "maxGrade": 9,
+        "amount": 20000
+      }
+    ],
+    "driverSeries": "운전",
+    "source": "지방공무원 수당 등에 관한 규정 별표 9 특수업무수당 1. 기술정보수당 (월 상한액, 4급 이상은 해당 업무 직접 담당자만)"
+  },
+  "waterWorks": {
+    "maxGrade": 5,
+    "amount": 50000,
+    "addon": 20000,
+    "operatorLicenseAddon": {
+      "1급": 40000,
+      "2급": 30000,
+      "3급": 20000
+    },
+    "source": "지방공무원 수당 등에 관한 규정 별표 9 장려수당 다목 (상하수도 관장기관 시설관리·급수·정수·배수·준설 업무 종사, 월 상한액). 정수시설운영관리사 가산은 정수장 근무자"
+  },
+  "publicEnterprise": {
+    "maxGrade": 5,
+    "amount": 80000,
+    "label": "특정업무경비 (공기업 종사)",
+    "source": "지방공기업 예산편성기준(행정안전부): 지방직영기업(상수도·하수도·공영개발 등) 사업에 종사하는 5급 이하 실무 담당 공무원 월 8만 원. 부산 명세서 항목명 '특정업무(공기업종사공무원)'"
+  },
+  "incomeTax": {
+    "status": "verify",
+    "source": "소득세법 시행령 별표 2 근로소득 간이세액표 산출 방식(근로소득공제·인적공제·연금보험료공제·특별소득공제 등·기본세율·근로소득세액공제·자녀세액공제)을 공식으로 계산한 어림. 표 값과 몇천 원 차이 날 수 있음",
+    "earnedDeduction": [
+      {
+        "upTo": 5000000,
+        "base": 0,
+        "from": 0,
+        "rate": 70
+      },
+      {
+        "upTo": 15000000,
+        "base": 3500000,
+        "from": 5000000,
+        "rate": 40
+      },
+      {
+        "upTo": 45000000,
+        "base": 7500000,
+        "from": 15000000,
+        "rate": 15
+      },
+      {
+        "upTo": 100000000,
+        "base": 12000000,
+        "from": 45000000,
+        "rate": 5
+      },
+      {
+        "upTo": 9000000000,
+        "base": 14750000,
+        "from": 100000000,
+        "rate": 2
+      }
+    ],
+    "earnedDeductionMax": 20000000,
+    "personalPerHead": 1500000,
+    "brackets": [
+      {
+        "upTo": 14000000,
+        "base": 0,
+        "from": 0,
+        "rate": 6
+      },
+      {
+        "upTo": 50000000,
+        "base": 840000,
+        "from": 14000000,
+        "rate": 15
+      },
+      {
+        "upTo": 88000000,
+        "base": 6240000,
+        "from": 50000000,
+        "rate": 24
+      },
+      {
+        "upTo": 150000000,
+        "base": 15360000,
+        "from": 88000000,
+        "rate": 35
+      },
+      {
+        "upTo": 300000000,
+        "base": 37060000,
+        "from": 150000000,
+        "rate": 38
+      },
+      {
+        "upTo": 500000000,
+        "base": 94060000,
+        "from": 300000000,
+        "rate": 40
+      },
+      {
+        "upTo": 1000000000,
+        "base": 174060000,
+        "from": 500000000,
+        "rate": 42
+      },
+      {
+        "upTo": 90000000000,
+        "base": 384060000,
+        "from": 1000000000,
+        "rate": 45
+      }
+    ],
+    "special": [
+      {
+        "upTo": 30000000,
+        "base": [
+          3100000,
+          3600000,
+          5000000
+        ],
+        "rate": [
+          4.0,
+          4.0,
+          7.0
+        ],
+        "minusFrom": 0,
+        "minusRate": 0
+      },
+      {
+        "upTo": 45000000,
+        "base": [
+          3100000,
+          3600000,
+          5000000
+        ],
+        "rate": [
+          4.0,
+          4.0,
+          7.0
+        ],
+        "minusFrom": 30000000,
+        "minusRate": 5.0
+      },
+      {
+        "upTo": 70000000,
+        "base": [
+          3100000,
+          3600000,
+          5000000
+        ],
+        "rate": [
+          1.5,
+          2.0,
+          5.0
+        ],
+        "minusFrom": 0,
+        "minusRate": 0
+      },
+      {
+        "upTo": 120000000,
+        "base": [
+          3100000,
+          3600000,
+          5000000
+        ],
+        "rate": [
+          0.5,
+          1.0,
+          3.0
+        ],
+        "minusFrom": 0,
+        "minusRate": 0
+      }
+    ],
+    "specialThreePlusExtraFrom": 40000000,
+    "specialThreePlusExtraRate": 4.0,
+    "creditLowRate": 55,
+    "creditThreshold": 1300000,
+    "creditHighBase": 715000,
+    "creditHighRate": 30,
+    "childCreditMonthly": [
+      12500,
+      29160
+    ],
+    "childCreditPerExtra": 25000,
+    "mealNonTaxableMax": 200000,
+    "tablePensionPercent": 4.75,
+    "tablePensionCap": 6370000,
+    "childcareNonTaxablePerChild": 200000
+  },
+  "deductions": {
+    "pensionPercent": 9.0,
+    "healthPercent": 7.19,
+    "longTermCarePercent": 0.9448,
+    "localIncomeTaxPercent": 10.0,
+    "source": "공무원연금법 기여금 기준소득월액의 9% (인사혁신처), 2026년 건강보험료율 7.19%·장기요양보험료율 0.9448% (국민건강보험공단 2026년 달라지는 제도), 지방소득세 = 소득세의 10%"
+  },
+  "holidayBonusPercent": 60,
+  "holidayBonusMonths": [
+    "2026-02",
+    "2026-09",
+    "2027-02",
+    "2027-09"
+  ],
+  "holidayBonusStatus": "verify",
+  "note": "명절휴가비 지급월은 명절이 든 달로 둠 (기관 보수 지급일에 따라 앞달일 수 있음, 확인 필요)",
+  "leaveCompensation": {
+    "ratePercent": 86,
+    "divisor": 30,
+    "maxDays": 17,
+    "midYearDays": 5,
+    "midYearMinRemaining": 10,
+    "midYearPayMonth": 6,
+    "yearEndPayMonth": 12,
+    "status": "user-confirmed",
+    "source": "공무원수당 등에 관한 규정 제18조의5(월봉급액×86%×1/30×일수). 규정 한도 20일(지방공무원 복무규정 제7조④)이지만 부산시 2026 하반기 연가보상일수 관리대장: 상반기 보상 시 하반기 최대 12일, 미보상 시 17일 → 한 해 17일. 상반기 6월급·하반기 12월급(사용자 확인)"
+  }
+}

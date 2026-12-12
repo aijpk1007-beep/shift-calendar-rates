@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "version": "2026.12.13",
+  "updatedOn": "2026-12-13",
+  "summary": [
+    "앱 내장 기준 데이터와 같은 첫 공개본"
+  ],
+  "files": [
+    {
+      "name": "allowances-2026.json",
+      "sha256": "11f8bb21beeaad9a82f18219c45e615c4141610825336d406691a94c90fa6933",
+      "bytes": 7942
+    },
+    {
+      "name": "annual-leave.json",
+      "sha256": "b487e6bf27194f7d56f3674a844dfb8c01f7c32e96d6a718b6eb5bd9ca6d5e25",
+      "bytes": 474
+    },
+    {
+      "name": "busan-org.json",
+      "sha256": "580e38998a6eff5b42791f843b9e212ea4b64a69f2a64f739534d1c4e134d87e",
+      "bytes": 6244
+    },
+    {
+      "name": "holidays.json",
+      "sha256": "f42803a1897dcb423bf9f4c0344cbc16e13dedaaabf0c0c2ab8a61c577e702d1",
+      "bytes": 1313
+    },
+    {
+      "name": "job-series.json",
+      "sha256": "0761359c889103eaf662433eb28c4a53c460ee5259b3c49c51c11fbe0a4be605",
+      "bytes": 4897
+    },
+    {
+      "name": "overtime-official-2026.json",
+      "sha256": "fe475dc9492aefcb0d5fcb7a138724b21d878c4b6e54abbfe1ea4abf9b7b18b0",
+      "bytes": 683
+    },
+    {
+      "name": "overtime-rule-2026.json",
+      "sha256": "2e09c51ee475695d8ad5cd66add89ce691da15fa6673f90ad4c4c1945a15a470",
+      "bytes": 287
+    },
+    {
+      "name": "pay-2026.json",
+      "sha256": "487021546df5c8459e7398bb60cbf35dfd38b27deafc5714618bbbc145e21a52",
+      "bytes": 919
+    }
+  ]
+}

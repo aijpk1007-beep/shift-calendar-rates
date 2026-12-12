@@ -1,0 +1,15 @@
+{
+ "kind": "annualLeave",
+ "effectiveFrom": "2024-07-02",
+ "status": "verify",
+ "source": "https://www.mpm.go.kr/mpm/info/infoService/BizService01",
+ "note": "국가공무원 기준표. 지방공무원 복무규정 원문 대조 필요 (지식 베이스 1.5)",
+ "bands": [
+  {"minMonths": 1, "days": 11},
+  {"minMonths": 12, "days": 15},
+  {"minMonths": 36, "days": 16},
+  {"minMonths": 48, "days": 17},
+  {"minMonths": 60, "days": 20},
+  {"minMonths": 72, "days": 21}
+ ]
+}

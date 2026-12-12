@@ -1,0 +1,34 @@
+{
+ "kind": "overtimeOfficial",
+ "effectiveFrom": "2026-01-01",
+ "status": "official",
+ "source": "https://www.law.go.kr/LSW/flDownload.do?flSeq=161179099",
+ "note": "행안부 처리지침 별표 2. 검산용",
+ "rates": {
+  "5": {
+   "overtimeHourly": 16053,
+   "nightHourly": 5351,
+   "holidayDaily": 129043
+  },
+  "6": {
+   "overtimeHourly": 13692,
+   "nightHourly": 4564,
+   "holidayDaily": 110065
+  },
+  "7": {
+   "overtimeHourly": 12368,
+   "nightHourly": 4123,
+   "holidayDaily": 99422
+  },
+  "8": {
+   "overtimeHourly": 12113,
+   "nightHourly": 4038,
+   "holidayDaily": 97373
+  },
+  "9": {
+   "overtimeHourly": 10949,
+   "nightHourly": 3650,
+   "holidayDaily": 88017
+  }
+ }
+}
