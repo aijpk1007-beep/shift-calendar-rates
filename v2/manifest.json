@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "version": "2026.12.13",
+  "version": "2026.12.13-2",
   "updatedOn": "2026-12-13",
   "summary": [
-    "앱 내장 기준 데이터와 같은 첫 공개본"
+    "인사 규칙 추가 (승진소요최저연수·근속승진 기간·장기재직휴가·시보)"
   ],
   "files": [
     {
@@ -45,6 +45,11 @@
       "name": "pay-2026.json",
       "sha256": "487021546df5c8459e7398bb60cbf35dfd38b27deafc5714618bbbc145e21a52",
       "bytes": 919
+    },
+    {
+      "name": "personnel.json",
+      "sha256": "cea5b058934ddea6ed7a3757652c72d523990a0a0ea77a4f5b4d99d5b4ff7b26",
+      "bytes": 971
     }
   ]
 }
