@@ -19,5 +19,13 @@
   "longServiceLeaveFromYears": 5,
   "note": "승진소요최저연수에서 빠지는 기간(휴직·직위해제·징계 등)은 앱에서 계산하지 않음",
   "probationMonths": 6,
-  "transferUsualMonths": 36
+  "transferUsualMonths": 36,
+  "gradeTitles": {
+    "9": "서기보",
+    "8": "서기",
+    "7": "주사보",
+    "6": "주사",
+    "5": "사무관",
+    "4": "서기관"
+  }
 }

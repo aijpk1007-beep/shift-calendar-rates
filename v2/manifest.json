@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "version": "2026.12.13-2",
+  "version": "2026.12.13-3",
   "updatedOn": "2026-12-13",
   "summary": [
-    "인사 규칙 추가 (승진소요최저연수·근속승진 기간·장기재직휴가·시보)"
+    "직급 명칭 추가 (인사 이력 발령직급)"
   ],
   "files": [
     {
@@ -48,8 +48,8 @@
     },
     {
       "name": "personnel.json",
-      "sha256": "cea5b058934ddea6ed7a3757652c72d523990a0a0ea77a4f5b4d99d5b4ff7b26",
-      "bytes": 971
+      "sha256": "a8768f38857ba6d3fb30f8de7be1489aeecd6922d9ff377f3c526c98dab1a7c6",
+      "bytes": 1120
     }
   ]
 }
