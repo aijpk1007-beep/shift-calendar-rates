@@ -1,0 +1,26 @@
+{
+  "kind": "pension",
+  "effectiveFrom": "2026-01-01",
+  "status": "official",
+  "source": "공무원연금법(2015 개정, 2016 시행). 기여금 기준소득월액의 9%·정부(지자체) 부담금 9%(인사혁신처 연금제도 안내). 퇴직연금은 재직 10년 이상, 재직기간 상한 36년. 지급률 2016년 1.878% → 2026~2035년 매년 0.004%p 인하해 2035년 1.7%. 2010년 이후 임용자 지급개시연령 65세. 조기퇴직연금 1년당 5%(최대 25%) 감액. 퇴직수당 = 기준소득월액 × 재직연수 × 재직기간별 비율(인사혁신처). 지급률 1.7% 가운데 1.0%는 전체 공무원 평균(A값)과 본인 소득(B값)을 반씩 반영(소득재분배).",
+  "contributionPercent": 9.0,
+  "governmentPercent": 9.0,
+  "minYears": 10,
+  "maxYears": 36,
+  "payRates": {
+    "2026": 1.736, "2027": 1.732, "2028": 1.728, "2029": 1.724, "2030": 1.720,
+    "2031": 1.716, "2032": 1.712, "2033": 1.708, "2034": 1.704, "2035": 1.700
+  },
+  "finalPayRate": 1.7,
+  "redistributionPart": 1.0,
+  "startAge": 65,
+  "earlyReductionPercentPerYear": 5,
+  "earlyReductionMaxPercent": 25,
+  "severanceRates": [
+    { "fromYears": 1, "rate": 0.065 },
+    { "fromYears": 5, "rate": 0.2275 },
+    { "fromYears": 10, "rate": 0.2925 },
+    { "fromYears": 15, "rate": 0.325 },
+    { "fromYears": 20, "rate": 0.39 }
+  ]
+}

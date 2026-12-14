@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "version": "2026.12.13-3",
-  "updatedOn": "2026-12-13",
+  "version": "2026.12.14",
+  "updatedOn": "2026-12-14",
   "summary": [
-    "직급 명칭 추가 (인사 이력 발령직급)"
+    "공무원연금 기준 추가 (기여율·지급률·지급개시연령·퇴직수당 비율)"
   ],
   "files": [
     {
@@ -45,6 +45,11 @@
       "name": "pay-2026.json",
       "sha256": "487021546df5c8459e7398bb60cbf35dfd38b27deafc5714618bbbc145e21a52",
       "bytes": 919
+    },
+    {
+      "name": "pension.json",
+      "sha256": "f21dd06070a5cc76fcdd695d9de2efdd10461372ed8c6485b79b94c379567a27",
+      "bytes": 1346
     },
     {
       "name": "personnel.json",
